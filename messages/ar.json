@@ -1,0 +1,35 @@
+{
+  "Nav": {
+    "brand": "أكاديمية دربني",
+    "courses": "الدورات",
+    "dashboard": "تقدمي",
+    "admin": "الإدارة",
+    "switch": "English"
+  },
+  "Courses": {
+    "title": "الدورات",
+    "search": "ابحث عن دورة",
+    "searchButton": "بحث",
+    "empty": "لا توجد دورات مطابقة",
+    "lessons": "{count, plural, zero {لا توجد دروس} one {درس واحد} two {درسان} few {# دروس} many {# درسًا} other {# درس}}",
+    "progress": "أكملت {done} من {total}",
+    "lessonsTitle": "الدروس",
+    "beginner": "مبتدئ",
+    "intermediate": "متوسط",
+    "advanced": "متقدم"
+  },
+  "Dashboard": {
+    "title": "تقدمي"
+  },
+  "Admin": {
+    "title": "دورة جديدة"
+  },
+  "Quiz": {
+    "question": "السؤال {current} من {total}",
+    "next": "التالي",
+    "finish": "إنهاء",
+    "score": "نتيجتك: {score} من {total}",
+    "retry": "حاول مجددًا",
+    "title": "اختبار قصير"
+  }
+}

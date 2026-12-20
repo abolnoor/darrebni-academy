@@ -1,0 +1,35 @@
+{
+  "Nav": {
+    "brand": "Darrebni Academy",
+    "courses": "Courses",
+    "dashboard": "My progress",
+    "admin": "Admin",
+    "switch": "العربية"
+  },
+  "Courses": {
+    "title": "Courses",
+    "search": "Search courses",
+    "searchButton": "Search",
+    "empty": "No matching courses",
+    "lessons": "{count, plural, =0 {No lessons} one {# lesson} other {# lessons}}",
+    "progress": "{done} of {total} completed",
+    "lessonsTitle": "Lessons",
+    "beginner": "Beginner",
+    "intermediate": "Intermediate",
+    "advanced": "Advanced"
+  },
+  "Dashboard": {
+    "title": "My progress"
+  },
+  "Admin": {
+    "title": "New course"
+  },
+  "Quiz": {
+    "question": "Question {current} of {total}",
+    "next": "Next",
+    "finish": "Finish",
+    "score": "Your score: {score} / {total}",
+    "retry": "Try again",
+    "title": "Quick quiz"
+  }
+}
