@@ -7,6 +7,13 @@ updates:
       interval: weekly
       day: monday
     open-pull-requests-limit: 5
+    ignore:
+      # TypeScript 7: typescript-eslint (used by eslint-config-next) does not support it yet. See PR #6.
+      - dependency-name: 'typescript'
+        update-types: ['version-update:semver-major']
+      # @types/node must match the Node.js version the app runs on (22). See PR #5.
+      - dependency-name: '@types/node'
+        update-types: ['version-update:semver-major']
     groups:
       # Lint tooling moves together (tracks the ESLint 10 peer-warning issue).
       lint:
